@@ -107,6 +107,7 @@ function rechercher() {
     affichercatalogue();
 }
 
+
 function resetrecherche() {
     document.getElementById("searchinput").value = ""; // on réinitialise la recherche à vide
     rechercher();
